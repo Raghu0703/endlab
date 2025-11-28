@@ -1,0 +1,60 @@
+/* Remove unwanted symbols */
+ul, ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Attendance buttons */
+.attendance-btn {
+    padding: 5px 12px;
+    margin: 2px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+/* Present button */
+.present {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Absent button */
+.absent {
+    background-color: #f44336;
+    color: white;
+}
+
+.attendance-btn:hover {
+    opacity: 0.8;
+}
